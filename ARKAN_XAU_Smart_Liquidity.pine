@@ -1,0 +1,2 @@
+//@version=6
+indicator("ARKAN XAU Smart Liquidity", overlay=true)
